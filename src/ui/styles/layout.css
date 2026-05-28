@@ -50,6 +50,16 @@
   pointer-events: none;
 }
 
+/* text-wrapper — горизонтальный паддинг для текстового контента */
+
+@utility text-wrapper {
+  padding-inline: 1rem;
+}
+
+@utility text-wrapper-* {
+  padding-inline: calc(var(--spacing) * --value(number));
+}
+
 /*  */
 
 @layer base {

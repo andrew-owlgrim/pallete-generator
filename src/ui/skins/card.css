@@ -4,7 +4,7 @@
 
 @layer components {
   .card {
-    background-color: var(--color-surface);
+    background-color: rgb(from var(--color-surface) r g b / 0.9);
     border-radius: var(--radius-lg);
     backdrop-filter: blur(40px);
   }

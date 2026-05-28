@@ -1,21 +1,14 @@
 import { forwardRef, type HTMLAttributes } from "react";
 import { cn } from "@/utils/cn";
 
-export type CardSkin = "default" | "floating" | "popover";
-
 export interface CardProps extends HTMLAttributes<HTMLDivElement> {
-  skin?: CardSkin;
+  /** Добавляет тонкую верхнюю границу-блик. */
+  glare?: boolean;
 }
 
-const skinClass: Record<CardSkin, string> = {
-  default: "skin-card",
-  floating: "skin-card-floating",
-  popover: "skin-card-popover",
-};
-
 export const Card = forwardRef<HTMLDivElement, CardProps>(
-  ({ skin = "default", className, ...props }, ref) => (
-    <div ref={ref} className={cn(skinClass[skin], className)} {...props} />
+  ({ glare, className, ...props }, ref) => (
+    <div ref={ref} className={cn("card", glare && "glare", className)} {...props} />
   ),
 );
 Card.displayName = "Card";

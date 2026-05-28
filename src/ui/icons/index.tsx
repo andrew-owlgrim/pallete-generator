@@ -1,6 +1,3 @@
-import { type ComponentProps } from "react";
-import clsx from "clsx";
-
 import IconAdd from "./add.svg?react";
 import IconAddPhoto from "./add-photo.svg?react";
 import IconApple from "./apple.svg?react";
@@ -29,8 +26,7 @@ import IconTiktok from "./tiktok.svg?react";
 import IconTuneH from "./tune-h.svg?react";
 import IconUndo from "./undo.svg?react";
 import IconYoutube from "./youtube.svg?react";
-
-// Library
+import Logo from "./logo.svg?react";
 
 export const icons = {
   add: IconAdd,
@@ -61,24 +57,7 @@ export const icons = {
   tuneH: IconTuneH,
   undo: IconUndo,
   youtube: IconYoutube,
+  logo: Logo,
 } as const;
 
 export type IconName = keyof typeof icons;
-
-// Component
-
-type IconProps = ComponentProps<"div"> & {
-  name: IconName;
-};
-
-const Icon = ({ name, className, ...props }: IconProps) => {
-  const Svg = icons[name];
-
-  return (
-    <div className={clsx("icon-wrapper", className)} {...props}>
-      <Svg className="icon" aria-hidden="true" />
-    </div>
-  );
-};
-
-export default Icon;

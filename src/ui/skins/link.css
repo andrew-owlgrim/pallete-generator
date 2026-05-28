@@ -13,15 +13,18 @@
 
     font-size: inherit;
     text-decoration: underline;
+    text-decoration-color: var(--color-second);
     text-underline-offset: 2px;
 
     font-weight: var(--font-weight-bold);
     cursor: pointer;
-    transition: color var(--duration-fast) var(--ease-out);
+    transition:
+      color ease-out var(--duration-fast),
+      text-decoration-color ease-out var(--duration-fast);
   }
 
   .link:hover {
-    text-decoration: underline;
+    text-decoration-color: var(--color-main);
   }
 
   .link:focus-visible {

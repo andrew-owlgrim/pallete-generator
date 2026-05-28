@@ -1,7 +1,7 @@
 import {
   forwardRef,
   type ComponentPropsWithoutRef,
-  type ElementRef,
+  type ComponentRef,
 } from "react";
 import * as TabsPrimitive from "@radix-ui/react-tabs";
 import { cn } from "@/utils/cn";
@@ -9,14 +9,14 @@ import { cn } from "@/utils/cn";
 export const Tabs = TabsPrimitive.Root;
 
 export const TabsList = forwardRef<
-  ElementRef<typeof TabsPrimitive.List>,
+  ComponentRef<typeof TabsPrimitive.List>,
   ComponentPropsWithoutRef<typeof TabsPrimitive.List>
 >(({ className, ...props }, ref) => (
   <TabsPrimitive.List
     ref={ref}
     className={cn(
-      "inline-flex items-center gap-1 rounded-full p-1",
-      "bg-[var(--color-surface-elevated)] border border-border",
+      "inline-flex items-center gap-[4px] rounded-full p-[4px]",
+      "bg-tile border border-border",
       className,
     )}
     {...props}
@@ -25,18 +25,18 @@ export const TabsList = forwardRef<
 TabsList.displayName = TabsPrimitive.List.displayName;
 
 export const TabsTrigger = forwardRef<
-  ElementRef<typeof TabsPrimitive.Trigger>,
+  ComponentRef<typeof TabsPrimitive.Trigger>,
   ComponentPropsWithoutRef<typeof TabsPrimitive.Trigger>
 >(({ className, ...props }, ref) => (
   <TabsPrimitive.Trigger
     ref={ref}
     className={cn(
-      "inline-flex h-7 items-center justify-center whitespace-nowrap rounded-full",
-      "px-3 text-sm font-medium text-muted-foreground",
-      "transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-ring)]",
+      "inline-flex h-[28px] items-center justify-center whitespace-nowrap rounded-full",
+      "px-[12px] text-second",
+      "text-md-medium transition-colors",
+      "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-main",
       "disabled:pointer-events-none disabled:opacity-50",
-      "data-[state=active]:bg-background data-[state=active]:text-foreground",
-      "data-[state=active]:shadow-[var(--shadow-popover)]",
+      "data-[state=active]:bg-surface data-[state=active]:text-main data-[state=active]:shadow-sm",
       className,
     )}
     {...props}
@@ -45,13 +45,13 @@ export const TabsTrigger = forwardRef<
 TabsTrigger.displayName = TabsPrimitive.Trigger.displayName;
 
 export const TabsContent = forwardRef<
-  ElementRef<typeof TabsPrimitive.Content>,
+  ComponentRef<typeof TabsPrimitive.Content>,
   ComponentPropsWithoutRef<typeof TabsPrimitive.Content>
 >(({ className, ...props }, ref) => (
   <TabsPrimitive.Content
     ref={ref}
     className={cn(
-      "mt-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-ring)] rounded-md",
+      "mt-[8px] rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-main",
       className,
     )}
     {...props}

@@ -18,6 +18,7 @@
     --btn-color: currentColor;
     --btn-bg: transparent;
 
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -110,6 +111,24 @@
 @layer components {
   .btn-muted {
     --btn-color: var(--color-second);
+  }
+}
+
+/* Spinner */
+
+@keyframes btn-spin {
+  to { transform: rotate(360deg); }
+}
+
+@layer components {
+  .btn-spinner {
+    width: 1em;
+    height: 1em;
+    border-radius: var(--radius-full);
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    animation: btn-spin 0.5s linear infinite;
+    flex-shrink: 0;
   }
 }
 
