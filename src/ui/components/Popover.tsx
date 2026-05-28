@@ -21,7 +21,7 @@ export const PopoverContent = forwardRef<
       align={align}
       sideOffset={sideOffset}
       className={cn(
-        "z-50 min-w-[8rem] skin-card-popover outline-none",
+        "z-50 min-w-8 skin-card-popover outline-none",
         "transition-opacity duration-150",
         "data-[state=open]:opacity-100 data-[state=closed]:opacity-0",
         className,

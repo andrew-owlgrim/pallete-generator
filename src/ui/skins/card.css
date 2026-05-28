@@ -1,23 +1,11 @@
+@utility glare {
+  border-top: 1px solid var(--color-border);
+}
+
 @layer components {
-  .skin-card {
+  .card {
     background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-xl);
-    padding: 1.25rem;
-  }
-
-  .skin-card-floating {
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-2xl);
-    box-shadow: var(--shadow-card);
-  }
-
-  .skin-card-popover {
-    background-color: var(--color-surface-elevated);
-    border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-popover);
-    padding: 0.5rem;
+    backdrop-filter: blur(40px);
   }
 }

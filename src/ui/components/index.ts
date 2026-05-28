@@ -1,10 +1,12 @@
 // Composed (skin-based)
-export { Button, type ButtonProps, type ButtonSkin, type ButtonSize } from "./Button";
-export { IconButton } from "./IconButton";
+export {
+  Button,
+  type ButtonProps,
+  type ButtonSkin,
+  type ButtonSize,
+} from "./Button";
 export { Input, type InputProps } from "./Input";
 export { Card, type CardProps, type CardSkin } from "./Card";
-export { Label, type LabelProps, type LabelSkin } from "./Label";
-export { Pill, type PillProps, type PillSkin } from "./Pill";
 
 // Radix wrappers
 export {

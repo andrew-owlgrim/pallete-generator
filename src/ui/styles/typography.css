@@ -1,92 +1,140 @@
+/* ── TOKENS ─────────────────────────────────────────────────────── */
+
 @theme {
-  /* Drop default text-* scale */
   --text-*: initial;
 
-  /* Fonts */
-
   --font-sans: "Onest", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
   --font-emoji: "Noto Emoji", sans-serif;
-
-  /* Weights — Onest variable, custom values. */
 
   --font-weight-light: 300;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-bold: 600;
+
+  --font-size-xs: 0.625rem;
+  --font-size-sm: 0.75rem;
+  --font-size-md: 0.875rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.25rem;
+
+  --tracking-caps: 0.08em;
 }
 
-/* Headings */
+/* ── TITLE STYLE  h1–h6 ─────────────────────────────────────────── */
 
 @utility h1 {
   font-size: 4rem;
   line-height: 4.5rem;
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: normal;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.02em;
   text-transform: capitalize;
 }
 
 @utility h2 {
   font-size: 2.5rem;
   line-height: 3rem;
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: normal;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.01em;
   text-transform: capitalize;
 }
 
 @utility h3 {
   font-size: 1.5rem;
   line-height: 2rem;
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: normal;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.005em;
   text-transform: capitalize;
 }
 
 @utility h4 {
   font-size: 1.25rem;
   line-height: 1.75rem;
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: normal;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0;
   text-transform: capitalize;
 }
 
 @utility h5 {
   font-size: 1rem;
   line-height: 1.5rem;
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: normal;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0;
   text-transform: capitalize;
 }
 
 @utility h6 {
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   line-height: 1.25rem;
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: normal;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0;
   text-transform: capitalize;
 }
 
-/* Body */
+/* ── TEXT STYLE ─────────────────────────────────────────────────── */
+/*
+ *  Два рабочих синтаксиса:
+ *    text-lg text-medium   — размер + отдельный модификатор веса
+ *    text-lg-medium        — составной класс (functional utility)
+ */
 
-@utility lead {
-  font-size: 1.25rem;
-  line-height: 1.75rem;
-  letter-spacing: 0.2px;
+/* size utilities — читают --text-fw, выставленный weight-модификатором */
+
+@utility text-sm {
+  font-size: var(--font-size-sm);
+  line-height: 1.125rem;
+  font-weight: var(--text-fw, var(--font-weight-regular));
 }
-
-@utility text {
-  font-size: 1rem;
+@utility text-md {
+  font-size: var(--font-size-md);
+  line-height: 1.3rem;
+  font-weight: var(--text-fw, var(--font-weight-regular));
+}
+@utility text-lg {
+  font-size: var(--font-size-lg);
   line-height: 1.5rem;
-  letter-spacing: 0.2px;
+  font-weight: var(--text-fw, var(--font-weight-regular));
+}
+@utility text-xl {
+  font-size: var(--font-size-xl);
+  line-height: 1.75rem;
+  font-weight: var(--text-fw, var(--font-weight-regular));
 }
 
-@utility caption {
-  font-size: 0.8rem;
-  line-height: 1.25rem;
-  letter-spacing: 0.2px;
+/* weight modifiers */
+
+@utility text-light {
+  --text-fw: var(--font-weight-light);
+}
+@utility text-regular {
+  --text-fw: var(--font-weight-regular);
+}
+@utility text-medium {
+  --text-fw: var(--font-weight-medium);
+}
+@utility text-bold {
+  --text-fw: var(--font-weight-bold);
 }
 
-@utility badge {
-  font-size: 0.6rem;
-  line-height: 1rem;
-  letter-spacing: 0.2px;
+/* compound functional utilities — text-{size}-{light|regular|medium|bold} */
+
+@utility text-sm-* {
+  font-size: var(--font-size-sm);
+  line-height: 1.125rem;
+  font-weight: --value(--font-weight-*);
+}
+@utility text-md-* {
+  font-size: var(--font-size-md);
+  line-height: 1.3rem;
+  font-weight: --value(--font-weight-*);
+}
+@utility text-lg-* {
+  font-size: var(--font-size-lg);
+  line-height: 1.5rem;
+  font-weight: --value(--font-weight-*);
+}
+@utility text-xl-* {
+  font-size: var(--font-size-xl);
+  line-height: 1.75rem;
+  font-weight: --value(--font-weight-*);
 }

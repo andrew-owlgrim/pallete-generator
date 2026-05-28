@@ -1,34 +1,38 @@
 @layer components {
-  .skin-link {
+  .link {
     display: inline-flex;
     align-items: center;
     gap: 0.25rem;
-    color: var(--color-accent);
-    background-color: transparent;
-    border: none;
     padding: 0;
+
+    color: var(--color-main);
+    background-color: transparent;
+
+    border: none;
+    border-radius: var(--radius-sm);
+
     font-size: inherit;
-    font-weight: 500;
-    cursor: pointer;
-    text-decoration: none;
+    text-decoration: underline;
     text-underline-offset: 2px;
+
+    font-weight: var(--font-weight-bold);
+    cursor: pointer;
     transition: color var(--duration-fast) var(--ease-out);
   }
 
-  .skin-link:hover {
+  .link:hover {
     text-decoration: underline;
   }
 
-  .skin-link:focus-visible {
-    outline: 2px solid var(--color-ring);
+  .link:focus-visible {
+    outline: 2px solid var(--color-border);
     outline-offset: 2px;
-    border-radius: var(--radius-sm);
   }
 
-  .skin-link-muted {
-    color: var(--color-muted-foreground);
+  .link-muted {
+    color: var(--color-second);
   }
-  .skin-link-muted:hover {
-    color: var(--color-foreground);
+  .link-muted:hover {
+    color: var(--color-main);
   }
 }
