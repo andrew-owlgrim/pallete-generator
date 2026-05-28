@@ -1,0 +1,33 @@
+/* Палитра UI */
+
+@theme {
+  --color-white: #fff;
+  --color-black: #000;
+  --color-dark-gray: #1a1a1a;
+  --color-red: #f53d5c;
+
+  --alpha-surface: 0.05;
+  --alpha-tile: 0.1;
+  --alpha-border: 0.2;
+  --alpha-muted: 0.4;
+  --alpha-second: 0.6;
+  --alpha-main: 1;
+
+  --color-bg: var(--color-dark-gray);
+  --color-surface: --alpha(var(--color-white) / var(--alpha-surface));
+  --color-tile: --alpha(var(--color-white) / var(--alpha-tile));
+  --color-border: --alpha(var(--color-white) / var(--alpha-border));
+  --color-muted: --alpha(var(--color-white) / var(--alpha-muted));
+  --color-second: --alpha(var(--color-white) / var(--alpha-second));
+  --color-main: var(--color-white);
+
+  --color-danger: var(--color-red);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-main);
+    color-scheme: dark;
+  }
+}

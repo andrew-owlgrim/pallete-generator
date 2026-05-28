@@ -1,0 +1,92 @@
+@theme {
+  /* Drop default text-* scale */
+  --text-*: initial;
+
+  /* Fonts */
+
+  --font-sans: "Onest", sans-serif;
+  --font-emoji: "Noto Emoji", sans-serif;
+
+  /* Weights — Onest variable, custom values. */
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+}
+
+/* Headings */
+
+@utility h1 {
+  font-size: 4rem;
+  line-height: 4.5rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: normal;
+  text-transform: capitalize;
+}
+
+@utility h2 {
+  font-size: 2.5rem;
+  line-height: 3rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: normal;
+  text-transform: capitalize;
+}
+
+@utility h3 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: normal;
+  text-transform: capitalize;
+}
+
+@utility h4 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: normal;
+  text-transform: capitalize;
+}
+
+@utility h5 {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: normal;
+  text-transform: capitalize;
+}
+
+@utility h6 {
+  font-size: 0.8rem;
+  line-height: 1.25rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: normal;
+  text-transform: capitalize;
+}
+
+/* Body */
+
+@utility lead {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  letter-spacing: 0.2px;
+}
+
+@utility text {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  letter-spacing: 0.2px;
+}
+
+@utility caption {
+  font-size: 0.8rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.2px;
+}
+
+@utility badge {
+  font-size: 0.6rem;
+  line-height: 1rem;
+  letter-spacing: 0.2px;
+}

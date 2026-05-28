@@ -1,0 +1,31 @@
+/* Базовые токены: типографика, радиусы, тени, длительности.
+   Цвета — в colors.css. */
+
+@theme {
+  /* Redefine tailwind base unit */
+  --spacing: 1rem;
+
+  /* Roundings */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 666px;
+
+  /* Shadows */
+  --shadow-xs: 0 0.5px 2px rgb(#000 / 0.25), 0 1px 4px rgb(#000 / 0.25);
+  --shadow-sm: 0 1px 4px rgb(#000 / 0.25), 0 2px 8px rgb(#000 / 0.25);
+  --shadow-md: 0 2px 8px rgb(#000 / 0.25), 0 4px 16px rgb(#000 / 0.25);
+  --shadow-lg: 0 4px 16px rgb(#000 / 0.25), 0 8px 32px rgb(#000 / 0.25);
+  --shadow-xl: 0 8px 32px rgb(#000 / 0.25), 0 16px 64px rgb(#000 / 0.25);
+
+  /* Transitions */
+  --duration-instant: 100ms;
+  --duration-fast: 200ms;
+  --duration-normal: 300ms;
+  --duration-slow: 400ms;
+  --duration-slowest: 500ms;
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

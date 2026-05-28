@@ -1,0 +1,57 @@
+/* Шортхенды для часто повторяющихся flex-композиций. */
+
+@utility row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+@utility col {
+  display: flex;
+  flex-direction: column;
+}
+
+@utility center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@utility between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@utility stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@utility cluster {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+@utility fill {
+  position: absolute;
+  inset: 0;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+}
